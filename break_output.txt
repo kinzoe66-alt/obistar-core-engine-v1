@@ -1,0 +1,456 @@
+
+>>> INPUT: build api
+
+=== RESPONSE ===
+Alright, Next step is to define the structure of api.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 0,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: build worker
+
+=== RESPONSE ===
+Alright, Next step is to define the structure of worker.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:worker",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 0,
+      "complete": false
+    },
+    "BUILD:worker": {
+      "step_index": 0,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue api
+
+=== RESPONSE ===
+Alright, Next step is to design the components of api.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 1,
+      "complete": false
+    },
+    "BUILD:worker": {
+      "step_index": 0,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue worker
+
+=== RESPONSE ===
+Alright, Next step is to design the components of worker.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:worker",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 1,
+      "complete": false
+    },
+    "BUILD:worker": {
+      "step_index": 1,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue api
+
+=== RESPONSE ===
+Alright, Next step is to implement the core parts of api.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 2,
+      "complete": false
+    },
+    "BUILD:worker": {
+      "step_index": 1,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue worker
+
+=== RESPONSE ===
+Alright, Next step is to implement the core parts of worker.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:worker",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 2,
+      "complete": false
+    },
+    "BUILD:worker": {
+      "step_index": 2,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue building the api system
+
+=== RESPONSE ===
+Alright, Next step is to test and refine api.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": false
+    },
+    "BUILD:worker": {
+      "step_index": 2,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue working on worker
+
+=== RESPONSE ===
+Alright, Next step is to test and refine worker.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:worker",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": false
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue api please
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue database
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue something random
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue a
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue w
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue api
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue api
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue api
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue api
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue building api
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue worker
+
+=== RESPONSE ===
+worker is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:worker",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": true
+    }
+  }
+}
+
+>>> INPUT: build
+
+=== RESPONSE ===
+worker is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:worker",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": true
+    }
+  }
+}
+
+>>> INPUT: continue building
+
+=== RESPONSE ===
+worker is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:worker",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": true
+    }
+  }
+}
+
+>>> INPUT: what is
+
+=== RESPONSE ===
+Invalid request.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:worker",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": true
+    }
+  }
+}
+
+>>> INPUT: ???
+
+=== RESPONSE ===
+Invalid request.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:worker",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 3,
+      "complete": true
+    }
+  }
+}

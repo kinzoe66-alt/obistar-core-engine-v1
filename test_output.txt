@@ -1,0 +1,27 @@
+
+>>> INPUT: build api
+Starting system build for: api | Next step: initialize
+
+>>> INPUT: continue
+Continuing work on: api | Next step: design
+
+>>> INPUT: build worker
+Starting system build for: worker | Next step: initialize
+
+>>> INPUT: continue
+Continuing work on: worker | Next step: design
+
+>>> INPUT: continue building api
+Continuing work on: api | Next step: implement
+
+>>> INPUT: continue worker
+Continuing work on: worker | Next step: implement
+
+>>> INPUT: build api
+Cannot rebuild while in progress.
+
+>>> INPUT: continue building api
+Continuing work on: api | Next step: validate
+
+>>> INPUT: what is python
+python is not defined.

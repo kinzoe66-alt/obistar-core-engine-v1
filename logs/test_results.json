@@ -1,0 +1,100 @@
+[
+  {
+    "input": "build api",
+    "task_type": "BUILD",
+    "step": "initialize",
+    "passed": true,
+    "timestamp": 1775878583.1636977
+  },
+  {
+    "input": "continue",
+    "task_type": "CONTINUE",
+    "step": "design",
+    "passed": true,
+    "timestamp": 1775878583.1659179
+  },
+  {
+    "input": "continue",
+    "task_type": "CONTINUE",
+    "step": "implement",
+    "passed": true,
+    "timestamp": 1775878583.1680763
+  },
+  {
+    "input": "continue",
+    "task_type": "CONTINUE",
+    "step": "validate",
+    "passed": true,
+    "timestamp": 1775878583.169974
+  },
+  {
+    "input": "continue",
+    "task_type": "BLOCKED",
+    "step": null,
+    "passed": true,
+    "timestamp": 1775878583.1724942
+  },
+  {
+    "input": "set api validation_passed true",
+    "task_type": null,
+    "step": null,
+    "passed": true,
+    "timestamp": 1775878583.1742926
+  },
+  {
+    "input": "continue",
+    "task_type": "CONTINUE",
+    "step": "complete",
+    "passed": true,
+    "timestamp": 1775878583.177176
+  },
+  {
+    "input": "build api",
+    "task_type": "GUARD",
+    "step": null,
+    "passed": true,
+    "timestamp": 1775878583.1776717
+  },
+  {
+    "input": "what have we done so far on api",
+    "task_type": null,
+    "step": null,
+    "passed": true,
+    "timestamp": 1775878583.1777303
+  },
+  {
+    "input": "what should we do next on api",
+    "task_type": null,
+    "step": null,
+    "passed": true,
+    "timestamp": 1775878583.1777596
+  },
+  {
+    "input": "   CONTINUE   API   ",
+    "task_type": "GUARD",
+    "step": null,
+    "passed": true,
+    "timestamp": 1775878583.1783125
+  },
+  {
+    "input": "continueeeee",
+    "task_type": null,
+    "step": null,
+    "passed": true,
+    "timestamp": 1775878583.1783564
+  },
+  {
+    "input": "",
+    "task_type": null,
+    "step": null,
+    "passed": true,
+    "timestamp": 1775878583.178368
+  },
+  {
+    "input": "what is python",
+    "task_type": null,
+    "step": null,
+    "passed": true,
+    "timestamp": 1775878589.2727506
+  }
+]

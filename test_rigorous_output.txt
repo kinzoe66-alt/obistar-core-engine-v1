@@ -1,0 +1,287 @@
+
+>>> INPUT: build api
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+Next step: define the structure of api.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 0,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+Next step: design the components of api.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 1,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+Next step: implement the core parts of api.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 2,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+Next step: test and refine api.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    }
+  }
+}
+
+>>> INPUT: continue
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    }
+  }
+}
+
+>>> INPUT: build api
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    }
+  }
+}
+
+>>> INPUT: build worker
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+Next step: define the structure of worker.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:worker",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 0,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue worker
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+Next step: design the components of worker.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:worker",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 1,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue building api
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 1,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue unknown
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 1,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue building unknown
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 1,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: build the api system please
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 1,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: continue building the api
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+api is complete.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 1,
+      "complete": false
+    }
+  }
+}
+
+>>> INPUT: what is python
+RUNNING CORRECT MAIN.PY
+
+=== RESPONSE ===
+Explanation: python.
+
+=== STATE ===
+{
+  "active_thread": "BUILD:api",
+  "threads": {
+    "BUILD:api": {
+      "step_index": 3,
+      "complete": true
+    },
+    "BUILD:worker": {
+      "step_index": 1,
+      "complete": false
+    }
+  }
+}

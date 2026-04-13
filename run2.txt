@@ -1,0 +1,56 @@
+> build api
+BUILD | step: initialize
+PASSED: True
+----------------------------------------
+> continue
+CONTINUE | step: design
+PASSED: True
+----------------------------------------
+> continue
+CONTINUE | step: implement
+PASSED: True
+----------------------------------------
+> continue
+CONTINUE | step: validate
+PASSED: True
+----------------------------------------
+> continue
+BLOCKED | step: None
+PASSED: True
+----------------------------------------
+> set api validation_passed true
+None | step: None
+PASSED: True
+----------------------------------------
+> continue
+CONTINUE | step: complete
+PASSED: True
+----------------------------------------
+> build api
+GUARD | step: None
+PASSED: True
+----------------------------------------
+> what have we done so far on api
+None | step: None
+PASSED: True
+----------------------------------------
+> what should we do next on api
+None | step: None
+PASSED: True
+----------------------------------------
+>    CONTINUE   API   
+GUARD | step: None
+PASSED: True
+----------------------------------------
+> continueeeee
+None | step: None
+PASSED: True
+----------------------------------------
+> 
+None | step: None
+PASSED: True
+----------------------------------------
+> what is python
+None | step: None
+PASSED: True
+----------------------------------------

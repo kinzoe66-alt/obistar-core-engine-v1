@@ -1,0 +1,112 @@
+{
+  "history": [
+    {
+      "input": "build api",
+      "response": "Starting system build for: build api"
+    },
+    {
+      "input": "continue building it",
+      "response": "Starting system build for: continue building it"
+    },
+    {
+      "input": "what is python",
+      "response": "Starting system build for: what is python"
+    },
+    {
+      "input": "build api",
+      "response_type": "guide",
+      "response": "Starting system build for: api",
+      "outcome": "SUCCESS",
+      "task_type": "BUILD",
+      "task_object": "api"
+    },
+    {
+      "input": "continue building it",
+      "response_type": "guide",
+      "response": "Starting system build for: api",
+      "outcome": "SUCCESS",
+      "task_type": "BUILD",
+      "task_object": "api"
+    },
+    {
+      "input": "what is python",
+      "response_type": "explain",
+      "response": "Providing explanation for: what is python",
+      "outcome": "SUCCESS",
+      "task_type": "EXPLAIN",
+      "task_object": "what is python"
+    },
+    {
+      "input": "build api",
+      "response_type": "guide",
+      "response": "Starting system build for: api",
+      "outcome": "SUCCESS",
+      "task_type": "BUILD",
+      "task_object": "api"
+    },
+    {
+      "input": "continue building it",
+      "response_type": "guide",
+      "response": "Starting system build for: api",
+      "outcome": "SUCCESS",
+      "task_type": "BUILD",
+      "task_object": "api"
+    },
+    {
+      "input": "what is python",
+      "response_type": "explain",
+      "response": "Providing explanation for: what is python",
+      "outcome": "SUCCESS",
+      "task_type": "EXPLAIN",
+      "task_object": "what is python"
+    }
+  ],
+  "execution_history": [
+    {
+      "input": "build api",
+      "response_type": "guide",
+      "response": "Starting system build for: build api",
+      "outcome": "SUCCESS"
+    },
+    {
+      "input": "continue building it",
+      "response_type": "guide",
+      "response": "Starting system build for: continue building it",
+      "outcome": "SUCCESS"
+    },
+    {
+      "input": "what is python",
+      "response_type": "guide",
+      "response": "Starting system build for: what is python",
+      "outcome": "MISALIGNED"
+    },
+    {
+      "input": "build api",
+      "response": "Starting system build for: api"
+    },
+    {
+      "input": "continue building it",
+      "response": "Starting system build for: api"
+    },
+    {
+      "input": "what is python",
+      "response": "Providing explanation for: what is python"
+    },
+    {
+      "input": "build api",
+      "response": "Starting system build for: api"
+    },
+    {
+      "input": "continue building it",
+      "response": "Starting system build for: api"
+    },
+    {
+      "input": "what is python",
+      "response": "Providing explanation for: what is python"
+    }
+  ],
+  "state": {
+    "active_task": "EXPLAIN",
+    "active_object": "what is python"
+  }
+}

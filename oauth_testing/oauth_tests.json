@@ -1,0 +1,18 @@
+[
+  {
+    "name": "missing_state",
+    "input": "OAuth flow without state parameter"
+  },
+  {
+    "name": "state_present",
+    "input": "OAuth flow uses state=abc123 and redirect_uri=https://example.com/callback"
+  },
+  {
+    "name": "state_but_empty",
+    "input": "OAuth flow uses state= and redirect_uri=https://example.com/callback"
+  },
+  {
+    "name": "state_in_text_only",
+    "input": "User mentions state but OAuth flow without state parameter"
+  }
+]

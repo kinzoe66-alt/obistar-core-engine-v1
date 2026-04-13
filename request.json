@@ -1,0 +1,5 @@
+{
+  "redirect_uri": "https://attacker.com/callback",
+  "registered_redirect_uri": "https://oauthdebugger.com/debug",
+  "state": "0v4bv3m51p3g"
+}
